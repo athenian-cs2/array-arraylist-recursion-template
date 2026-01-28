@@ -28,11 +28,6 @@ public class MyMain {
         }
     }
 
-
-    // **************************
-    // In-class Practice Problems
-    // **************************
-
     // Write a method that uses recursion to add up all the
     // values in an array
 
@@ -97,9 +92,9 @@ public class MyMain {
     // You should write this yourself!
 
 
-    // ********************
-    // Examples From Class:
-    // ********************
+    // *********************************
+    // Example code: floodFill algorithm
+    // *********************************
     public static void floodFill(char[][] mat, int row, int col) {
         // Check out of bounds, return
         if (row < 0 || col < 0 || row >= mat.length || col >= mat[0].length){
@@ -124,12 +119,6 @@ public class MyMain {
             floodFill(mat, row+1, col);
         }
     }
-
-
-
-    // ********************
-    // Methods for homework:
-    // ********************
 
     // This recursive method checks if the array contains exactly
     // count copies of the integer x
